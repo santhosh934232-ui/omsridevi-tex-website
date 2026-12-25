@@ -9,14 +9,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--maroon:#4a1420;--maroon2:#6d1f31;--gold:#d4af37;--gold2:#b7791f;--cream:#e8e4de;--ink:#2b1a12;--muted:#6f5947;--card:#fff;--line:#ead9bd;--green:#22c55e}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip;width:100%}body{margin:0;width:100%;max-width:100vw;overflow-x:clip;font-family:Inter,system-ui,Arial,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
-a{color:inherit}.topbar{width:100%;background:var(--maroon);color:#fff8ee;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.04em}
-header{width:100%;position:sticky;top:0;z-index:50;background:rgba(232,228,222,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden!important;width:100%}body{margin:0;width:100%;max-width:100vw;overflow-x:hidden!important;font-family:Inter,system-ui,Arial,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+a{color:inherit}.topbar{width:100vw;max-width:100vw;background:var(--maroon);color:#fff8ee;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.04em}
+header{width:100vw;max-width:100vw;position:sticky;top:0;z-index:50;background:rgba(232,228,222,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav{max-width:1220px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{font-family:Fraunces,serif;font-size:28px;font-weight:800;letter-spacing:.02em;color:var(--maroon)}.logo span{color:var(--gold2)}
 .links{display:flex;gap:26px;font-weight:700}.links a{text-decoration:none;position:relative}.links a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:.3s}.links a:hover:after{width:100%}
 .callbtn{background:var(--maroon);color:white!important;padding:11px 18px;border-radius:999px}.callbtn:after{display:none}.menu-btn{display:none;border:0;background:var(--maroon);color:white;width:46px;height:46px;border-radius:14px;font-size:24px;cursor:pointer}.mobile-menu{display:none;padding:0 16px 16px}.mobile-menu.open{display:grid;gap:8px}.mobile-menu a{background:white;border:1px solid var(--line);padding:14px 16px;border-radius:14px;text-decoration:none;font-weight:800}
-.hero{max-width:1220px;margin:auto;padding:58px 22px 34px;display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center;position:relative}
+.hero{overflow:hidden;max-width:1220px;margin:auto;padding:58px 22px 34px;display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center;position:relative}
 .hero:before{content:"";position:absolute;width:min(520px,90vw);height:min(520px,90vw);border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.28),transparent 65%);right:-120px;top:-80px;pointer-events:none}
 .eyebrow{color:var(--gold2);font-weight:900;letter-spacing:.2em;font-size:12px}.hero h1{font-family:Fraunces,serif;font-size:clamp(46px,7vw,82px);line-height:.96;margin:16px 0;color:var(--maroon)}
 .hero h1 em{color:var(--gold2);font-style:normal}.hero p{font-size:18px;line-height:1.75;color:var(--muted);max-width:560px}
@@ -24,10 +24,10 @@ header{width:100%;position:sticky;top:0;z-index:50;background:rgba(232,228,222,.
 .btn:hover{transform:translateY(-3px)}.btn.primary{background:var(--maroon);color:white;box-shadow:0 16px 34px rgba(74,20,32,.25)}.btn.gold{background:linear-gradient(135deg,var(--gold),#f3d67b);color:#3a2405}.btn.ghost{background:white;border-color:var(--line)}
 .stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}.stats b{font-family:Fraunces,serif;font-size:30px;color:var(--maroon);display:block}.stats span{color:var(--muted);font-size:13px;font-weight:700}
 .hero-card{position:relative;border-radius:34px;overflow:hidden;box-shadow:0 30px 80px rgba(74,20,32,.28);border:6px solid white;animation:float 6s ease-in-out infinite}
-.hero-card img{width:100%;height:560px;object-fit:contain;object-position:center;background:#ddd6cc;display:block;transition:opacity .6s}
+.hero-card img{max-width:100%;width:100%;height:560px;object-fit:contain;object-position:center;background:#ddd6cc;display:block;transition:opacity .6s}
 .hero-badge{position:absolute;left:18px;bottom:18px;background:rgba(74,20,32,.92);color:white;padding:14px 18px;border-radius:18px}.hero-badge b{display:block;font-size:18px}.hero-badge span{color:#f3d67b;font-size:13px;font-weight:800}
 @keyframes float{50%{transform:translateY(-9px)}}
-.marquee{background:var(--maroon);color:#f7e7bd;overflow:hidden;padding:14px 0;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.marquee{width:100vw;max-width:100vw;background:var(--maroon);color:#f7e7bd;overflow:hidden;padding:14px 0;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .marquee-track{display:flex;gap:44px;white-space:nowrap;font-weight:900;letter-spacing:.12em;animation:scroll 24s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
 .section{max-width:1220px;margin:auto;padding:64px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
 .section h2{font-family:Fraunces,serif;font-size:clamp(36px,5vw,56px);margin:8px 0;color:var(--maroon)}.section .sub{color:var(--muted);line-height:1.7;max-width:650px}
@@ -36,7 +36,7 @@ header{width:100%;position:sticky;top:0;z-index:50;background:rgba(232,228,222,.
 .search{margin-left:auto;background:white;border:1px solid var(--line);border-radius:999px;padding:12px 18px;min-width:240px;font:inherit;outline:none}.search:focus{border-color:var(--gold)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 14px 38px rgba(90,55,10,.12);border:1px solid #f0e2c8;transition:.35s;cursor:pointer;opacity:0;transform:translateY(24px)}
 .card.show{opacity:1;transform:none}.card:hover{transform:translateY(-8px);box-shadow:0 24px 54px rgba(74,20,32,.2)}
-.card .imgwrap{overflow:hidden;position:relative}.card img{width:100%;height:360px;object-fit:cover;object-position:top center;background:#ddd6cc;display:block;transition:.5s}.card:hover img{transform:scale(1.06)}
+.card .imgwrap{overflow:hidden;position:relative}.card img{max-width:100%;width:100%;height:360px;object-fit:cover;object-position:top center;background:#ddd6cc;display:block;transition:.5s}.card:hover img{max-width:100%;transform:scale(1.06)}
 .design{position:absolute;top:12px;left:12px;background:rgba(74,20,32,.92);color:white;padding:7px 11px;border-radius:999px;font-size:12px;font-weight:900}
 .card-body{padding:17px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
 .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px}.tag{color:var(--gold2);font-weight:900;font-size:12px;letter-spacing:.08em}.enquire{color:var(--maroon);font-weight:900}.heart{border:0;background:#fff3d9;color:var(--maroon);width:40px;height:40px;border-radius:50%;font-size:22px;cursor:pointer}.chip{border:1px solid #dcc28d;background:white;padding:9px 15px;border-radius:999px;font-weight:800;cursor:pointer}.chip.active{background:var(--gold);color:#3a2405}.modal{opacity:0;transition:opacity .35s}.modal.open{opacity:1}.modal-box{transform:translateY(36px) scale(.96);transition:transform .45s cubic-bezier(.2,.9,.25,1.15)}.modal.open .modal-box{transform:none}
@@ -51,15 +51,15 @@ header{width:100%;position:sticky;top:0;z-index:50;background:rgba(232,228,222,.
 form{display:grid;gap:13px}input,select,textarea{font:inherit;padding:15px 17px;border:1px solid #e2cfa6;border-radius:16px;background:white;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .submit{background:#16a34a;color:white;border:0;padding:16px;border-radius:16px;font-weight:900;cursor:pointer;font-size:16px}
 footer{background:#2b0d16;color:#e9d6ae;padding:42px 22px;text-align:center}footer b{font-family:Fraunces,serif;font-size:26px;color:white}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#22c55e;color:white;text-decoration:none;font-weight:900;padding:15px 20px;border-radius:999px;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:pulse 2s infinite}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:pulse 2s infinite}.wa-float svg{width:34px;height:34px;fill:white}
 @keyframes pulse{50%{transform:scale(1.05)}}
 .modal{position:fixed;inset:0;background:rgba(30,8,14,.82);backdrop-filter:blur(8px);z-index:100;display:none;place-items:center;padding:18px}.modal.open{display:grid}
-.modal-box{background:white;border-radius:28px;max-width:920px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;max-height:92vh}.modal-box img{width:100%;height:100%;min-height:560px;object-fit:cover;object-position:top center;background:#ddd6cc}
+.modal-box{background:white;border-radius:28px;max-width:920px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;max-height:92vh}.modal-box img{max-width:100%;width:100%;height:100%;min-height:560px;object-fit:cover;object-position:top center;background:#ddd6cc}
 .modal-info{padding:34px}.modal-info h3{font-family:Fraunces,serif;font-size:38px;color:var(--maroon);margin:10px 0}.modal-info p{color:var(--muted);line-height:1.75}
 .close{float:right;border:0;background:#f6ead2;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer}
 .reveal{opacity:0;transform:translateY(28px);transition:.7s}.reveal.visible{opacity:1;transform:none}
 @media(max-width:980px){.menu-btn{display:block}.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(3,1fr)}.feature-grid{grid-template-columns:1fr}.about,.enquiry{grid-template-columns:1fr}.links a:not(.callbtn){display:none}}
-@media(max-width:640px){.nav{padding:14px 12px;justify-content:flex-start;gap:8px}.logo{font-size:19px;white-space:nowrap}.links{margin-left:auto}.callbtn{white-space:nowrap;padding:10px 13px}.menu-btn{margin-left:4px;flex:0 0 auto}.logo{font-size:23px}.callbtn{padding:9px 13px}.hero{padding:38px 16px 24px}.hero-card img{height:430px}.section{padding:46px 16px}.grid{grid-template-columns:1fr 1fr;gap:12px}.card img{height:250px}.card-body{padding:13px}.card h3{font-size:16px}.search{margin-left:0;width:100%}.modal-box{grid-template-columns:1fr;overflow:auto}.modal-box img{min-height:420px;height:420px}.stats{gap:18px}.wa-float{right:12px;bottom:12px;padding:13px 16px}}
+@media(max-width:640px){.nav{padding:14px 12px;justify-content:flex-start;gap:8px}.logo{font-size:19px;white-space:nowrap}.links{margin-left:auto}.callbtn{white-space:nowrap;padding:10px 13px}.menu-btn{margin-left:4px;flex:0 0 auto}.logo{font-size:23px}.callbtn{padding:9px 13px}.hero{padding:38px 16px 24px}.hero-card img{max-width:100%;height:430px}.section{padding:46px 16px}.grid{grid-template-columns:1fr 1fr;gap:12px}.card img{max-width:100%;height:250px}.card-body{padding:13px}.card h3{font-size:16px}.search{margin-left:0;width:100%}.modal-box{grid-template-columns:1fr;overflow:auto}.modal-box img{max-width:100%;min-height:420px;height:420px}.stats{gap:18px}.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:pulse 2s infinite}.wa-float svg{width:34px;height:34px;fill:white}}
 </style>
 </head>
 <body>
@@ -96,7 +96,7 @@ footer{background:#2b0d16;color:#e9d6ae;padding:42px 22px;text-align:center}foot
 <form id="enquiryForm"><input id="name" placeholder="Your name"><select id="designSelect"></select><input id="size" placeholder="Child age / size needed"><textarea id="message" rows="3" placeholder="Any message?"></textarea><button class="submit">Send on WhatsApp</button></form></div></section>
 </main>
 <footer><b>OMSRIDEVI TEX</b><p>Ranganoor • Valappady • Salem - 636 104<br>Cell: 95437 36162</p></footer>
-<a class="wa-float" target="_blank" href="https://wa.me/919543736162?text=Hello%20OMSRIDEVI%20TEX%2C%20I%20want%20dress%20collection%20details.">WhatsApp Us</a>
+<a class="wa-float" target="_blank" aria-label="Chat on WhatsApp" href="https://wa.me/919543736162?text=Hello%20OMSRIDEVI%20TEX%2C%20I%20want%20dress%20collection%20details."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-2c1.3.7 2.7 1 4.1 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.3 0-2.6-.3-3.7-1l-.3-.2-2.8.7.7-2.7-.2-.3c-.8-1.2-1.2-2.6-1.2-4C8.5 12.8 11.9 9.5 16 9.5s7.5 3.3 7.5 7.4-3.4 7.8-7.5 7.8zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1-.2.2-.6.7-.7.9-.1.2-.2.2-.4.1-2-1-3.3-1.8-4.6-4-.3-.6.3-.5.9-1.8.1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.5 3.9 4.8 5.2 1.8 1 2.5 1.1 3.4.9.6-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg></a>
 <div class="modal" id="modal"><div class="modal-box"><img id="modalImg" alt="Selected dress design"><div class="modal-info"><button class="close" id="closeModal">×</button><div class="eyebrow" id="modalCode"></div><h3 id="modalTitle"></h3><p id="modalDesc"></p><p><b>Price:</b> Please contact the shop for price, size and availability.</p><div class="actions"><a class="btn primary" id="modalWa" target="_blank">Enquire This Design</a><button class="btn ghost" id="shareBtn">Share Design</button><button class="btn gold" id="favBtn">♡ Shortlist</button></div><div class="actions"><button class="btn ghost" id="prevBtn">← Previous</button><button class="btn ghost" id="nextBtn">Next →</button></div><p>Swipe left or right on mobile to see more designs.</p></div></div></div>
 <script>
 const designs=[
@@ -156,6 +156,6 @@ modalEl.addEventListener('touchstart',e=>touchX=e.touches[0].clientX,{passive:tr
 modalEl.addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>55)openDesign(dx<0?(currentId===29?1:currentId+1):(currentId===1?29:currentId-1));touchX=null},{passive:true});
 let installPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e});
 document.getElementById('installBtn').onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null}else alert('Open browser menu and choose Add to Home Screen / Install App.')};
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=3').catch(()=>{});
 </script>
 </body></html>
